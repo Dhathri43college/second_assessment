@@ -1,22 +1,20 @@
 
 package com.calculator;
 
-public class calci {
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
-    public int add(int a, int b) {
-        return a + b;
+public class CalciTest {
+
+    private final calci calc = new calci();
+
+    @Test
+    public void testAdd() {
+        assertEquals(8, calc.add(5, 3));
     }
 
-    public int subtract(int a, int b) {
-        return a - b;
-    }
-
-    public static void main(String[] args) {
-
-        calci calc = new calci();
-
-        System.out.println("--- Simple Calculator Execution ---");
-        System.out.println("Addition (5 + 3): " + calc.add(5, 3));
-        System.out.println("Subtraction (5 - 3): " + calc.subtract(5, 3));
+    @Test
+    public void testSubtract() {
+        assertEquals(2, calc.subtract(5, 3));
     }
 }
