@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class CalciTest {
 
-    private final calci calc = new calci();
+    private final Calci calc = new Calci();
 
     @Test
     public void testAdd() {
