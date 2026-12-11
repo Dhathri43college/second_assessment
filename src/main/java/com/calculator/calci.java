@@ -1,6 +1,6 @@
 package com.calculator;
 
-public class calculator {
+public class calci {
     public int add(int a, int b) { 
         return a + b; 
     }
