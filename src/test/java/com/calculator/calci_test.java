@@ -3,7 +3,7 @@ package com.calculator;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class calculatorTest {
+public class calci_test {
     private final calculator calc = new calculator();
 
     @Test
