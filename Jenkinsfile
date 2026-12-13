@@ -48,19 +48,11 @@ pipeline {
                 echo 'Starting SonarQube analysis...'
 
                 withSonarQubeEnv('SonarQube-Local') {
-                    withCredentials([
-                        string(
-                            credentialsId: 'calculator1',
-                            variable: 'SONAR_TOKEN'
-                        )
-                    ]) {
-                        bat '''
-                            mvn -B -ntp sonar:sonar ^
-                            -Dsonar.projectKey=%SONAR_PROJECT_KEY% ^
-                            -Dsonar.host.url=%SONAR_HOST_URL% ^
-                            -Dsonar.token=%SONAR_TOKEN%
-                        '''
-                    }
+                    bat '''
+                        mvn -B -ntp sonar:sonar ^
+                        -Dsonar.projectKey=%SONAR_PROJECT_KEY% ^
+                        -Dsonar.projectName=second-internals
+                    '''
                 }
             }
         }
@@ -68,7 +60,7 @@ pipeline {
 
     post {
         success {
-            echo 'Simple Calculator CI Pipeline completed successfully!'
+            echo 'CI Pipeline completed successfully!'
         }
 
         failure {
