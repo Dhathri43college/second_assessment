@@ -8,7 +8,7 @@ pipeline {
     }
 
     environment {
-        SONAR_PROJECT_KEY = 'calculator1'
+        SONAR_PROJECT_KEY = 'second-internals'
         SONAR_HOST_URL = 'http://localhost:9000'
     }
 
