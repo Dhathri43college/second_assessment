@@ -1,20 +1,13 @@
 
 package com.calculator;
 
-import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.assertEquals;
+public class Calci {
 
-public class CalciTest {
-
-    private final calci calc = new calci();
-
-    @Test
-    public void testAdd() {
-        assertEquals(8, calc.add(5, 3));
+    public int add(int a, int b) {
+        return a + b;
     }
 
-    @Test
-    public void testSubtract() {
-        assertEquals(2, calc.subtract(5, 3));
+    public int subtract(int a, int b) {
+        return a - b;
     }
 }
